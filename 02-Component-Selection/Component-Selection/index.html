@@ -621,15 +621,6 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#final-design-changes" class="md-nav__link">
-    <span class="md-ellipsis">
-      Final Design Changes
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#design-constraints-used-to-judge-options" class="md-nav__link">
     <span class="md-ellipsis">
       Design Constraints Used to Judge Options
@@ -666,27 +657,9 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#final-build-the-mcp6001-on-the-pcb-was-damaged-when-a-bad-solder-joint-on-the-l7805s-ground-leg-let-the-5-v-rail-rise-to-about-85-v-which-is-above-the-mcp6001s-6-v-maximum-pad-2-of-the-footprint-also-lifted-while-i-was-removing-the-damaged-part-i-replaced-it-with-the-mcp6002-ip-backup-mounted-on-a-small-protoboard-and-wired-to-the-boards-test-points-and-remaining-u4-pads-using-the-same-r11r12-gain-resistors-on-the-pcb-the-unused-second-amplifier-is-tied-off-in-b-to-gnd-in-b-to-out-b-so-it-cant-oscillate" class="md-nav__link">
-    <span class="md-ellipsis">
-      Final build: The MCP6001 on the PCB was damaged when a bad solder joint on the L7805's ground leg let the 5 V rail rise to about 8.5 V, which is above the MCP6001's 6 V maximum. Pad 2 of the footprint also lifted while I was removing the damaged part. I replaced it with the MCP6002-I/P backup, mounted on a small protoboard and wired to the board's test points and remaining U4 pads, using the same R11/R12 gain resistors on the PCB. The unused second amplifier is tied off (+IN B to GND, −IN B to OUT B) so it can't oscillate.
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#3-low-pass-filter-humidity-sensing-subsystem" class="md-nav__link">
     <span class="md-ellipsis">
       3. Low-Pass Filter — Humidity Sensing Subsystem
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#rationale-the-rc-filter-is-the-simplest-solution-that-removes-noise-well-above-the-sensors-bandwidth-in-the-final-firmware-each-reading-is-the-average-of-16-adc-samples-which-smooths-the-remaining-noise-and-still-updates-once-per-second" class="md-nav__link">
-    <span class="md-ellipsis">
-      Rationale: The RC filter is the simplest solution that removes noise well above the sensor's bandwidth. In the final firmware, each reading is the average of 16 ADC samples, which smooths the remaining noise and still updates once per second.
     </span>
   </a>
   
@@ -1103,15 +1076,6 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#final-design-changes" class="md-nav__link">
-    <span class="md-ellipsis">
-      Final Design Changes
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#design-constraints-used-to-judge-options" class="md-nav__link">
     <span class="md-ellipsis">
       Design Constraints Used to Judge Options
@@ -1148,27 +1112,9 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#final-build-the-mcp6001-on-the-pcb-was-damaged-when-a-bad-solder-joint-on-the-l7805s-ground-leg-let-the-5-v-rail-rise-to-about-85-v-which-is-above-the-mcp6001s-6-v-maximum-pad-2-of-the-footprint-also-lifted-while-i-was-removing-the-damaged-part-i-replaced-it-with-the-mcp6002-ip-backup-mounted-on-a-small-protoboard-and-wired-to-the-boards-test-points-and-remaining-u4-pads-using-the-same-r11r12-gain-resistors-on-the-pcb-the-unused-second-amplifier-is-tied-off-in-b-to-gnd-in-b-to-out-b-so-it-cant-oscillate" class="md-nav__link">
-    <span class="md-ellipsis">
-      Final build: The MCP6001 on the PCB was damaged when a bad solder joint on the L7805's ground leg let the 5 V rail rise to about 8.5 V, which is above the MCP6001's 6 V maximum. Pad 2 of the footprint also lifted while I was removing the damaged part. I replaced it with the MCP6002-I/P backup, mounted on a small protoboard and wired to the board's test points and remaining U4 pads, using the same R11/R12 gain resistors on the PCB. The unused second amplifier is tied off (+IN B to GND, −IN B to OUT B) so it can't oscillate.
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#3-low-pass-filter-humidity-sensing-subsystem" class="md-nav__link">
     <span class="md-ellipsis">
       3. Low-Pass Filter — Humidity Sensing Subsystem
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#rationale-the-rc-filter-is-the-simplest-solution-that-removes-noise-well-above-the-sensors-bandwidth-in-the-final-firmware-each-reading-is-the-average-of-16-adc-samples-which-smooths-the-remaining-noise-and-still-updates-once-per-second" class="md-nav__link">
-    <span class="md-ellipsis">
-      Rationale: The RC filter is the simplest solution that removes noise well above the sensor's bandwidth. In the final firmware, each reading is the average of 16 ADC samples, which smooths the remaining noise and still updates once per second.
     </span>
   </a>
   
@@ -1286,7 +1232,7 @@
 </tr>
 </tbody>
 </table>
-<h2 id="final-design-changes">Final Design Changes</h2>
+<p><strong>Final Design Changes</strong></p>
 <p>The PCB was built from the schematic on the Schematic page, but three things changed during assembly and testing. Each one is explained in more detail in its section below.</p>
 <ul>
 <li><strong>Sensor:</strong> The SHT31-ARP-B needs solder paste and a reflow oven, and we did not have solder paste, so a photoresistor is used as a stand in sensor (see section 1).</li>
@@ -1576,7 +1522,8 @@
 </ol>
 <p><strong>Choice:</strong> Option 1: Microchip MCP6001T-I/OT</p>
 <p><strong>Rationale:</strong> The amplifier has to pass the sensor's full 0.5-4.5 V output on a single 5 V supply without loading the sensor, which can only drive ±100 µA and 5 nF. The MCP6001's rail to rail input and output handles this, and its 170 µA max draw barely affects the power budget. I set it up as a non inverting amplifier with R11 = 330 Ω and R12 = 10 kΩ, which gives a gain of 1.03. That keeps the output just inside the rails, so it uses nearly the whole 0-5 V ADC range without clipping. The LM358 was rejected because its output tops out around 3.5 V, which would cut off the top quarter of the humidity range. The MCP6002 works the same way and is easier to solder, so I ordered it as the breadboard version and as a backup.</p>
-<h2 id="final-build-the-mcp6001-on-the-pcb-was-damaged-when-a-bad-solder-joint-on-the-l7805s-ground-leg-let-the-5-v-rail-rise-to-about-85-v-which-is-above-the-mcp6001s-6-v-maximum-pad-2-of-the-footprint-also-lifted-while-i-was-removing-the-damaged-part-i-replaced-it-with-the-mcp6002-ip-backup-mounted-on-a-small-protoboard-and-wired-to-the-boards-test-points-and-remaining-u4-pads-using-the-same-r11r12-gain-resistors-on-the-pcb-the-unused-second-amplifier-is-tied-off-in-b-to-gnd-in-b-to-out-b-so-it-cant-oscillate"><strong>Final build:</strong> The MCP6001 on the PCB was damaged when a bad solder joint on the L7805's ground leg let the 5 V rail rise to about 8.5 V, which is above the MCP6001's 6 V maximum. Pad 2 of the footprint also lifted while I was removing the damaged part. I replaced it with the MCP6002-I/P backup, mounted on a small protoboard and wired to the board's test points and remaining U4 pads, using the same R11/R12 gain resistors on the PCB. The unused second amplifier is tied off (+IN B to GND, −IN B to OUT B) so it can't oscillate.</h2>
+<p><strong>Final build</strong> The MCP6001 on the PCB was damaged when a bad solder joint on the L7805's ground leg let the 5 V rail rise to about 8.5 V, which is above the MCP6001's 6 V maximum. Pad 2 of the footprint also lifted while I was removing the damaged part. I replaced it with the MCP6002-I/P backup, mounted on a small protoboard and wired to the board's test points and remaining U4 pads, using the same R11/R12 gain resistors on the PCB. The unused second amplifier is tied off (+IN B to GND, −IN B to OUT B) so it can't oscillate.</p>
+<hr>
 <h2 id="3-low-pass-filter-humidity-sensing-subsystem">3. Low-Pass Filter — <strong>Humidity Sensing Subsystem</strong></h2>
 <p>The filter block is built from passives, which the assignment excludes. It is included here briefly because it is a block on my diagram.</p>
 <ol>
@@ -1655,7 +1602,8 @@
 </li>
 </ol>
 <p><strong>Choice:</strong> Option 1 in hardware, plus Option 3 averaging in firmware.</p>
-<h2 id="rationale-the-rc-filter-is-the-simplest-solution-that-removes-noise-well-above-the-sensors-bandwidth-in-the-final-firmware-each-reading-is-the-average-of-16-adc-samples-which-smooths-the-remaining-noise-and-still-updates-once-per-second"><strong>Rationale:</strong> The RC filter is the simplest solution that removes noise well above the sensor's bandwidth. In the final firmware, each reading is the average of 16 ADC samples, which smooths the remaining noise and still updates once per second.</h2>
+<p><strong>Rationale:</strong> The RC filter is the simplest solution that removes noise well above the sensor's bandwidth. In the final firmware, each reading is the average of 16 ADC samples, which smooths the remaining noise and still updates once per second.</p>
+<hr>
 <h2 id="4-5-v-voltage-regulator-humidity-sensing-subsystem-power">4. 5 V Voltage Regulator — <strong>Humidity Sensing Subsystem power</strong></h2>
 <ol>
 <li>
