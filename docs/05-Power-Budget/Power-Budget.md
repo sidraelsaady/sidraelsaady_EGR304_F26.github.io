@@ -2,11 +2,10 @@
 
 A power budget adds up the worst-case current every part of my board can draw, so I can check that the regulator, the fuse, and the wall adapter are sized correctly and that nothing will overheat. I listed every part that draws current on the regulated **+5 V rail**: the Curiosity Nano, the SHT31-ARP-B humidity sensor, the MCP6001 op amp and its gain resistors, the three indicator LEDs, the UART level-shift divider, and the button and reset pull-ups. Each value is the **maximum** current from the part's datasheet, or a worst-case calculation for resistors and LEDs. I then added a **25 % safety margin** and carried the result back to the **+9 V input rail**, where the L7805CV's own quiescent current is added.
 
-![Power budget, page 1: summary and major components](budget1.png)
+![Power budget, page 1: summary and major components](finalpowerbudgetphoto1)
 
-![Power budget, page 2: +5 V rail](budget2.png)
+![Power budget, continued](finalpowerbudgetphoto2)
 
-![Power budget, page 3: +9 V input rail and design checks](budget3.png)
 
 ## Conclusions
 
