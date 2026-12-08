@@ -814,6 +814,39 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#raw-pcb" class="md-nav__link">
+    <span class="md-ellipsis">
+      Raw PCB
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Raw PCB">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#finished-pcb-after-soldering-and-testing" class="md-nav__link">
+    <span class="md-ellipsis">
+      Finished PCB (After Soldering and Testing)
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#as-built-changes" class="md-nav__link">
+    <span class="md-ellipsis">
+      As Built Changes
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#downloads" class="md-nav__link">
     <span class="md-ellipsis">
       Downloads
@@ -1016,6 +1049,39 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#raw-pcb" class="md-nav__link">
+    <span class="md-ellipsis">
+      Raw PCB
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Raw PCB">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#finished-pcb-after-soldering-and-testing" class="md-nav__link">
+    <span class="md-ellipsis">
+      Finished PCB (After Soldering and Testing)
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#as-built-changes" class="md-nav__link">
+    <span class="md-ellipsis">
+      As Built Changes
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#downloads" class="md-nav__link">
     <span class="md-ellipsis">
       Downloads
@@ -1065,6 +1131,19 @@
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../sidrapcbfront.png" data-desc-position="bottom"><img alt="Front layout showing component placement, top copper, silkscreen, and the board outline" src="../sidrapcbfront.png"></a></p>
 <h3 id="back">Back</h3>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../sidrapcbback.png" data-desc-position="bottom"><img alt="Back layout showing bottom copper, silkscreen, and the board outline as viewed from the back" src="../sidrapcbback.png"></a></p>
+<h2 id="raw-pcb">Raw PCB</h2>
+<p>(ADD PHOTO)</p>
+<h4 id="finished-pcb-after-soldering-and-testing">Finished PCB (After Soldering and Testing)</h4>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="FINISHED_FRONT.jpg" data-desc-position="bottom"><img alt="Finished PCB front" src="FINISHED_FRONT.jpg"></a>
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="FINISHED_BACK.jpg" data-desc-position="bottom"><img alt="Finished PCB back" src="FINISHED_BACK.jpg"></a></p>
+<h2 id="as-built-changes">As Built Changes</h2>
+<p>The board was built from the Revision L.1 design with these changes, made during assembly and testing:</p>
+<ul>
+<li><strong>Sensor (U3):</strong> The SHT31-ARP-B was not installed.A photoresistor wired from TP4 to GND, with R2 (10 kΩ to +5VA) as its pull Up, is used as a stand in sensor.</li>
+<li><strong>Op amp (U4):</strong> The MCP6001T stopped working after a bad solder joint on the L7805 let the 5 V rail rise to about 8.5 V, and pad 2 lifted while I was removing it. An MCP6002-I/P on a small protoboard replaces it, wired to the board's test points and remaining U4 pads.</li>
+<li><strong>Team UART:</strong> The UART to Zander's hub board was moved from the ribbon connector J2 to the spare GPIO header J4 (pin 1 = TX on RC4, pin 2 = RX on RC5), with ground shared through J2 pin 8.</li>
+</ul>
+<p>These changes are discussed further on the Hardware V2.0 page.</p>
 <h2 id="downloads">Downloads</h2>
 <table>
 <thead>
@@ -1093,6 +1172,14 @@
 </tbody>
 </table>
 <h2 id="verification">Verification</h2>
+<p>I brought the board up one section at a time, checking each with a multimeter before moving on:</p>
+<ol>
+<li><strong>Power input:</strong> With the 9 V adapter connected, the 5 V rail first measured about 8.5 V because of a bad solder joint on the L7805. After I reflowed the regulator, TP1 (+5V) measured 5 V.</li>
+<li><strong>Shorts check:</strong> With the power off, there was no short between +5VA and GND, and the decoupling capacitors' solder joints were checked for continuity.</li>
+<li><strong>Analog path:</strong> After the op amp replacement, TP5 (op amp output) followed TP4 (input), reading about 5 V with the input tied high and about 0 V with it tied low.</li>
+<li><strong>Microcontroller:</strong> The Curiosity Nano was programmed through MPLAB X and printed ADC readings and button presses to the USB serial port.</li>
+<li><strong>Team connection:</strong> The board sent 'TOD,DAY' / `TOD, NIGHT' messages over UART to Zander's hub board.</li>
+</ol>
 
 
 
