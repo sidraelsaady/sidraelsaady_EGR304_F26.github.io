@@ -22,8 +22,7 @@ title: PCB Design
 
 #### Finished PCB (After Soldering and Testing)
 
-![Finished PCB front](FINISHED_FRONT.jpg)
-![Finished PCB back](FINISHED_BACK.jpg)
+![Finished PCB soldered](pcbsoldered.png)
 
 ## As Built Changes
 
