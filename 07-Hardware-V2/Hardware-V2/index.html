@@ -26,7 +26,7 @@
 
     
       
-        <title>Hardware V2 - EGR 304 Data Sheet Template</title>
+        <title>Hardware V2.0 - EGR 304 Data Sheet Template</title>
       
     
     
@@ -89,6 +89,11 @@
     <label class="md-overlay" for="__drawer"></label>
     <div data-md-component="skip">
       
+        
+        <a href="#hardware-v20" class="md-skip">
+          Skip to content
+        </a>
+      
     </div>
     <div data-md-component="announce">
       
@@ -120,7 +125,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Hardware V2
+              Hardware V2.0
             
           </span>
         </div>
@@ -777,16 +782,102 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  <span class="md-ellipsis">
+    Hardware V2.0
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
       
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
   <span class="md-ellipsis">
-    Hardware V2
+    Hardware V2.0
   </span>
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#1-sensor" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. Sensor
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-match-the-op-amp-footprint-to-a-part-we-can-solder-and-replace" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. Match the op amp footprint to a part we can solder and replace
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-protect-the-analog-rail-from-overvoltage" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. Protect the analog rail from overvoltage
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-match-the-team-connector-pinout-and-the-uart-pins" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. Match the team connector pinout and the UART pins
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-add-a-ground-pin-to-the-spare-gpio-header" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. Add a ground pin to the spare GPIO header
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-remove-parts-the-final-design-didnt-need" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. Remove parts the final design didn't need
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -873,6 +964,70 @@
   
   
   
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#1-sensor" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. Sensor
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-match-the-op-amp-footprint-to-a-part-we-can-solder-and-replace" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. Match the op amp footprint to a part we can solder and replace
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-protect-the-analog-rail-from-overvoltage" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. Protect the analog rail from overvoltage
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-match-the-team-connector-pinout-and-the-uart-pins" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. Match the team connector pinout and the UART pins
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-add-a-ground-pin-to-the-spare-gpio-header" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. Add a ground pin to the spare GPIO header
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-remove-parts-the-final-design-didnt-need" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. Remove parts the final design didn't need
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
   
 </nav>
                   </div>
@@ -895,7 +1050,27 @@
   
 
 
-  <h1>Hardware V2</h1>
+<h1 id="hardware-v20">Hardware V2.0</h1>
+<p>This page describes what I would change if I built a second version of my humidity sensing board. Every item comes from a problem I ran into while assembling, testing and connecting the Version 1 board to my team. The schematic below is the Version 1 design, and each section refers to the part of it that would change.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../04-Schematic/SCHEMATIC_IMAGE.png" data-desc-position="bottom"><img alt="Version 1 schematic" src="../04-Schematic/SCHEMATIC_IMAGE.png"></a></p>
+<h2 id="1-sensor">1. Sensor</h2>
+<p><strong>Problem:</strong> My sensor comes in a 2.5 × 2.5 mm DFN-8 package with no leads and a ground pad underneath. It has to be reflowed with solder paste, and we did not have solder paste for the reflow oven, so the sensor was never installed. I had to use a photoresistor from TP4 to GND, with R2 as its pull up, as a stand in so the rest of the analog path could still be tested.</p>
+<p><strong>V2.0 change:</strong> Replace the bare DFN footprint with a header for a pre assembled SHT31 breakout board or keep the footprint and add a through hole header beside it so either option can be used. A breakout can be soldered with a regular iron and replaced without rework. </p>
+<h2 id="2-match-the-op-amp-footprint-to-a-part-we-can-solder-and-replace">2. Match the op amp footprint to a part we can solder and replace</h2>
+<p><strong>Problem:</strong> U4 used a SOT-23-5 footprint for the MCP6001T. When the first op amp stopped working, removing it lifted pad 2 (GND), and the replacement had to be an MCP6002-I/P on a protoboard, wired to the board's pads and test points.</p>
+<p><strong>V2.0 change:</strong> Use an 8-pin DIP footprint with a socket for an MCP6002-I/P. A socketed through hole part can be swapped in seconds and won't damage the pads. Focusing on through hole parts instead of surface mounts wouldve made this easier.</p>
+<h2 id="3-protect-the-analog-rail-from-overvoltage">3. Protect the analog rail from overvoltage</h2>
+<p><strong>Problem:</strong> A bad solder joint on the L7805CV (U2) let the 5 V rail rise to about 8.5 V. Reflowing the regulator brought it back to 5 V, but the MCP6001 is rated for 6.0 V maximum and did not work afterward. Nothing on the board limited how high the rail could go.</p>
+<p><strong>V2.0 change:</strong> Add a diode from +5V to GND after the regulator so a fault clamps the rail instead of reaching the sensor, op amp and Nano. I would also add a series resistor so the clamp has something to work against. </p>
+<h2 id="4-match-the-team-connector-pinout-and-the-uart-pins">4. Match the team connector pinout and the UART pins</h2>
+<p><strong>Problem:</strong> On J2, my board receives on pin 1 and transmits on pin 2. A ribbon cable connects pin 1 to pin 1 and pin 2 to pin 2 so the pinout has to be agreed on by the whole team, with one board's TX landing on the other board's RX. For the final demo, I moved the team UART to the spare header J4 (pins 1 and 2, RC4/RC5) to connect to Zander's hub board.</p>
+<p><strong>V2.0 change:</strong> Re check J2's pin assignment against the team block diagram before layout, and label TX and RX on the silkscreen next to the connector. Also, on the PIC18F57Q43, only UART1 can put both TX and RX on port C, so the UART pins should be checked against it before.</p>
+<h2 id="5-add-a-ground-pin-to-the-spare-gpio-header">5. Add a ground pin to the spare GPIO header</h2>
+<p><strong>Problem:</strong> J4 brings out eight spare GPIO pins but has no ground. When I used J4 for the team UART, ground had to come from a separate wire on J2 pin 8 or TP2.</p>
+<p><strong>V2.0 change:</strong> Make J4 a 1×10 header with GND and +5V at the ends so anything plugged into it has a reference and power on the same connector.</p>
+<h2 id="6-remove-parts-the-final-design-didnt-need">6. Remove parts the final design didn't need</h2>
+<p><strong>Problem:</strong> R4 and R5 were drawn as a 5 V to 3.3 V divider for the UART, but the team UART runs at 5 V, so R5 was not needed. </p>
+<p><strong>V2.0 change:</strong> Replace the divider with a single series resistor on TX. This simplifies the board</p>
 
 
 
@@ -903,7 +1078,8 @@
 
 
 
-
+  
+  
 
 
 
