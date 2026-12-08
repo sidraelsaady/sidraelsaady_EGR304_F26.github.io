@@ -90,7 +90,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#overview" class="md-skip">
+        <a href="#individual-block-diagram" class="md-skip">
           Skip to content
         </a>
       
@@ -361,6 +361,26 @@
     
     
       <li class="md-tabs__item">
+        <a href="../../08-Resources/Resources/" class="md-tabs__link">
+          
+  
+    
+  
+  08 Resources
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
         <a href="../../Appendix/" class="md-tabs__link">
           
   
@@ -506,6 +526,8 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
+        
+      
       
         <label class="md-nav__link md-nav__link--active" for="__toc">
           
@@ -534,6 +556,8 @@
   
   
   
+    
+  
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
@@ -551,9 +575,27 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#block-diagram" class="md-nav__link">
+  <a href="#old-lock-diagram" class="md-nav__link">
     <span class="md-ellipsis">
-      Block Diagram
+      Old lock Diagram
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#new-block-diagram" class="md-nav__link">
+    <span class="md-ellipsis">
+      New block Diagram
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-each-block-meets-the-team-product-requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      How Each Block Meets the Team Product Requirements
     </span>
   </a>
   
@@ -861,6 +903,52 @@
     
       
         
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../08-Resources/Resources/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    08 Resources
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
           
         
       
@@ -924,6 +1012,8 @@
   
   
   
+    
+  
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
@@ -941,9 +1031,27 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#block-diagram" class="md-nav__link">
+  <a href="#old-lock-diagram" class="md-nav__link">
     <span class="md-ellipsis">
-      Block Diagram
+      Old lock Diagram
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#new-block-diagram" class="md-nav__link">
+    <span class="md-ellipsis">
+      New block Diagram
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-each-block-meets-the-team-product-requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      How Each Block Meets the Team Product Requirements
     </span>
   </a>
   
@@ -972,17 +1080,85 @@
   
 
 
-  <h1>Individual Block Diagram</h1>
-
+<h1 id="individual-block-diagram">Individual Block Diagram</h1>
 <h2 id="overview">Overview</h2>
-<p>This block diagram shows how my humidity sensing board is laid out and how it connects to the rest of Team 202's Environmental Monitoring Device. My board measures relative humidity and sends the reading to Zander Boward's hub board, which shows it on the LCD.</p>
-<p>The dashed boxes show the two <strong>power levels</strong> on my board. The bottom box is the unregulated 9 V side, a wall adapter plugs into the barrel jack, and a 500 mA fast-blow fuse protects everything after it. The L7805CV regulator sits across both boxes because it takes in 9 V and puts out a steady 5 V. Everything in the top box runs on that 5 V rail, including the Curiosity Nano, the sensor, the op amp, and the LEDs.</p>
-<p>The main signal path runs left to right across the top. The Sensirion SHT31-ARP-B humidity <strong>sensor</strong> outputs an analog voltage from about 0.5 V at 0 %RH to 4.5 V at 100 %RH. That goes into a Microchip MCP6001 op amp set up as a non-inverting amplifier with a gain of 1.1, which stretches the signal to about 0.55 to 4.95 V. A passive RC low-pass filter with a cutoff around 16 Hz then cleans up noise before the signal reaches the ADC on pin RA0. The sensor also has a temperature output, which goes to RA1.</p>
-<p>Inside the Curiosity Nano, I'm using four peripherals, the ADC for the two analog signals, UART1 to talk to the hub, digital outputs on RD0 and RD1 for a heartbeat LED and a debug LED, and a digital input on RB0 for a pushbutton with hardware debounce.</p>
-<p>My board connects to Zander's hub through <strong>Connector</strong> 1, a 2x4 IDC header on an 8-wire ribbon cable. The hub sends on pin 1 and listens on pin 2, so my board receives on pin 1 (UART RX, RC3) and sends humidity data on pin 2 (UART TX, RC2). Both lines use the team's 3.3 V UART level. Pin 8 is ground, and pins 3 through 7 aren't used.</p>
-<p><strong>This subsystem is sensing only, so there's no actuator.</strong></p>
-<h2 id="block-diagram">Block Diagram</h2>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../sidrablockdiagram.drawio.png" data-desc-position="bottom"><img alt="Individual block diagram for the humidity sensing subsystem" src="../sidrablockdiagram.drawio.png"></a></p>
+<p>This block diagram shows how my humidity sensing board is laid out and how it connects to the rest of Team 202's Environmental Monitoring Device. My board was designed to measure relative humidity and send the reading to Zander Boward's hub board, which shows it on the LCD. In the final build, a photoresistor stands in for the humidity sensor, and my board sends a time of day status to the hub based on the light level.</p>
+<p>The dashed boxes show the two power levels on my board. The bottom box is the unregulated 9 V side and a 500 mA fast blow fuse protects everything after it. The L7805CV regulator sits across both boxes because it takes in 9 V and puts out a steady 5 V. </p>
+<p>The main signal path runs left to right across the top. The sensor block feeds an analog voltage into a Microchip op amp set up as a non inverting amplifier with a gain of about 1.03 which buffers the signal so the sensor isn't loaded down. A passive RC low pass filter with a cutoff around 16 Hz then cleans up noise before the signal reaches the ADC on pin RA0.</p>
+<p>In the original design the sensor is a Sensirion SHT31-ARP-B, which outputs about 0.5 V at 0 %RH to 4.5 V at 100 %RH. Because we did not have solder paste to reflow its DFN package, the final build uses a photoresistor with a 10 kΩ pull-up in the sensor block instead: bright light gives a low voltage and darkness gives a high voltage. The op amp is an MCP6002-I/P on a protoboard, which replaced the original MCP6001 after it was damaged.</p>
+<p>My board connects to Zander's hub over a 5 V UART at 9600 baud. The PCB has a 2x4 IDC ribbon header (J2) for this, with RX on pin 1, TX on pin 2 and ground on pin 8. In the final build, the UART runs through the spare GPIO header J4 instead: J4 pin 1 is TX (RC4), J4 pin 2 is RX (RC5), and ground is shared through J2 pin 8.</p>
+<p>This subsystem is sensing only, so there's no actuator.</p>
+<h2 id="old-lock-diagram">Old lock Diagram</h2>
+<p>Old block Diagram</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../individual-block-diagram.png" data-desc-position="bottom"><img alt="Individual block diagram" src="../individual-block-diagram.png"></a></p>
+<h2 id="new-block-diagram">New block Diagram</h2>
+<h2 id="how-each-block-meets-the-team-product-requirements">How Each Block Meets the Team Product Requirements</h2>
+<table>
+<thead>
+<tr>
+<th>Block</th>
+<th>What it does</th>
+<th>Requirement it supports</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>9 V wall adapter + barrel jack</td>
+<td>Supplies the board from a standard 9 V adapter</td>
+<td>Course supply requirement, PR 1.5</td>
+</tr>
+<tr>
+<td>500 mA fuse</td>
+<td>Opens on a short circuit replaceable in clips</td>
+<td>PR 6.1 (input current ≤ 1.5 A)</td>
+</tr>
+<tr>
+<td>L7805CV 5 V regulator</td>
+<td>Steady 5 V rail, with built in current limit and thermal shutdown</td>
+<td>PR 6.2</td>
+</tr>
+<tr>
+<td>Sensor (SHT31-ARP-B, photoresistor in final build)</td>
+<td>Converts the real world quantity into an analog voltage</td>
+<td>PR 2.1 (the SHT31 is ±2 %RH, better than ±3 %RH) and the project's real-world signal requirement</td>
+</tr>
+<tr>
+<td>Op amp (gain = 1.03)</td>
+<td>Buffers the sensor so it isn't loaded, keeps the signal inside the 0-5 V ADC range</td>
+<td>Project signal conditioning requirement</td>
+</tr>
+<tr>
+<td>RC low-pass filter</td>
+<td>Removes noise above about 16 Hz before the ADC</td>
+<td>Project signal conditioning requirement, PR 2.4 (fast enough for a reading every 2 s)</td>
+</tr>
+<tr>
+<td>Curiosity Nano (PIC18F57Q43)</td>
+<td>Reads the ADC, makes the day/night decision, and sends messages to the hub</td>
+<td>PR 2.4 (sends an update every second), course microcontroller requirement</td>
+</tr>
+<tr>
+<td>UART link to the hub (J2 / J4)</td>
+<td>Carries messages to Zander's hub board over the team's 5 V UART</td>
+<td>PR 1.4 (team ribbon/UART standard)</td>
+</tr>
+<tr>
+<td>Isolation jumpers (JP1, JP2, JP3, JP9) and test points</td>
+<td>Let each section be disconnected and measured on its own</td>
+<td>PR 2.5, PR 2.6 (test the board alone before connecting to the team)</td>
+</tr>
+<tr>
+<td>Pushbutton (RB0)</td>
+<td>User input with hardware debounce, resets the day/night</td>
+<td>Debugging and user input</td>
+</tr>
+<tr>
+<td>LEDs (power, heartbeat, debug)</td>
+<td>Show power and program status</td>
+<td>Debugging</td>
+</tr>
+</tbody>
+</table>
 
 
 
