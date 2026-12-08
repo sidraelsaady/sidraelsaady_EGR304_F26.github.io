@@ -17,7 +17,7 @@ title: Schematics
 ![Humidity sensing subsystem schematic](SCHEMATIC_IMAGE.png)
 
 * [Schematic PDF](KiCAD304_Humidity_SE.pdf)
-* [KiCad project ZIP (includes custom symbol and footprint libraries)](SidraElsaady_KiCad_Final.zip)
+* [KiCad project ZIP (includes custom symbol and footprint libraries)](finalkicaddec.zip)
 
 ## Overview
 
