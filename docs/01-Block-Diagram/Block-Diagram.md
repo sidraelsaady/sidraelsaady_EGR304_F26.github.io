@@ -22,7 +22,7 @@ This subsystem is sensing only, so there's no actuator.
 
 Old block Diagram
 
-![Individual block diagram](individual-block-diagram.png)
+![Individual block diagram](Sidrablockdiagram.png)
 
 ## New block Diagram
 
