@@ -24,7 +24,7 @@ This table lists the major components used in the final, as built version of my 
 | 5 V regulator | 5 V 1.5 A linear regulator, TO-220 | STMicroelectronics | L7805CV | Unchanged |
 | Power source | 9 V 1.2 A wall adapter | CUI Devices | SWI12-9-N-P5 | Unchanged |
 
-## Final Design Changes
+**Final Design Changes**
 
 The PCB was built from the schematic on the Schematic page, but three things changed during assembly and testing. Each one is explained in more detail in its section below.
 
@@ -153,7 +153,8 @@ The PCB was built from the schematic on the Schematic page, but three things cha
 
 **Rationale:** The amplifier has to pass the sensor's full 0.5-4.5 V output on a single 5 V supply without loading the sensor, which can only drive ±100 µA and 5 nF. The MCP6001's rail to rail input and output handles this, and its 170 µA max draw barely affects the power budget. I set it up as a non inverting amplifier with R11 = 330 Ω and R12 = 10 kΩ, which gives a gain of 1.03. That keeps the output just inside the rails, so it uses nearly the whole 0-5 V ADC range without clipping. The LM358 was rejected because its output tops out around 3.5 V, which would cut off the top quarter of the humidity range. The MCP6002 works the same way and is easier to solder, so I ordered it as the breadboard version and as a backup.
 
-**Final build:** The MCP6001 on the PCB was damaged when a bad solder joint on the L7805's ground leg let the 5 V rail rise to about 8.5 V, which is above the MCP6001's 6 V maximum. Pad 2 of the footprint also lifted while I was removing the damaged part. I replaced it with the MCP6002-I/P backup, mounted on a small protoboard and wired to the board's test points and remaining U4 pads, using the same R11/R12 gain resistors on the PCB. The unused second amplifier is tied off (+IN B to GND, −IN B to OUT B) so it can't oscillate.
+**Final build** The MCP6001 on the PCB was damaged when a bad solder joint on the L7805's ground leg let the 5 V rail rise to about 8.5 V, which is above the MCP6001's 6 V maximum. Pad 2 of the footprint also lifted while I was removing the damaged part. I replaced it with the MCP6002-I/P backup, mounted on a small protoboard and wired to the board's test points and remaining U4 pads, using the same R11/R12 gain resistors on the PCB. The unused second amplifier is tied off (+IN B to GND, −IN B to OUT B) so it can't oscillate.
+ 
 ---
 
 ## 3. Low-Pass Filter — **Humidity Sensing Subsystem**
@@ -189,6 +190,7 @@ The filter block is built from passives, which the assignment excludes. It is in
 **Choice:** Option 1 in hardware, plus Option 3 averaging in firmware.
 
 **Rationale:** The RC filter is the simplest solution that removes noise well above the sensor's bandwidth. In the final firmware, each reading is the average of 16 ADC samples, which smooths the remaining noise and still updates once per second.
+
 ---
 
 ## 4. 5 V Voltage Regulator — **Humidity Sensing Subsystem power**
