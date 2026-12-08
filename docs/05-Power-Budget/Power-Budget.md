@@ -21,4 +21,4 @@ From the prepared power budget:
 
 ## Resources
 
-The power budget is available as a [PDF download](finalpowerbudgetdecsubmission.numbers) and an [Microsoft Excel sheet](SE_Power_Budgetfinal.xlsx)
+The power budget is available as a [PDF download](finalpowerbudgetdecsubmission.pdf) and an [Microsoft Excel sheet](finalpowerbudgetdecsubmission.numbers)
