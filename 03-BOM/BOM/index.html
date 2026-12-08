@@ -642,6 +642,21 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Parts list">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#final-build-changes" class="md-nav__link">
+    <span class="md-ellipsis">
+      Final build changes
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -931,6 +946,21 @@
       Parts list
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="Parts list">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#final-build-changes" class="md-nav__link">
+    <span class="md-ellipsis">
+      Final build changes
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -1337,8 +1367,49 @@
 <td style="text-align: right;">-</td>
 <td>Already owned</td>
 </tr>
+<tr>
+<td>Stand-in sensor</td>
+<td>Photoresistor (light-dependent resistor), replaces U3 in final build</td>
+<td>—</td>
+<td>—</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td>Lab stock</td>
+</tr>
+<tr>
+<td>Rework</td>
+<td>Protoboard for MCP6002 op amp</td>
+<td>—</td>
+<td>—</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td>Lab stock</td>
+</tr>
+<tr>
+<td>Rework</td>
+<td>Hookup wire for protoboard and R2-to-TP4 jumper</td>
+<td>—</td>
+<td>—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td>Lab stock</td>
+</tr>
 </tbody>
 </table>
+<h3 id="final-build-changes">Final build changes</h3>
+<p>The board was built from the original BOM with these changes:</p>
+<ul>
+<li><strong>U3 (SHT31-ARP-B) not installed.</strong> It needed solder paste and a reflow oven, and we did not have solder paste. A photoresistor connected from TP4 to GND, with R2 as its pull up, is used as a stand in sensor.</li>
+<li><strong>U4 replaced.</strong> The MCP6001T-I/OT stopped working after an overvoltage on the 5 V rail, and pad 2 lifted during removal. The MCP6002-I/P (originally ordered for breadboard testing) is mounted on a protoboard and wired to the board.</li>
+<li><strong>R5 not installed (DNS).</strong> The team UART runs at 5 V, so the 3.3 V divider is not needed.</li>
+<li></li>
+</ul>
 <h2 id="cost-summary">Cost summary</h2>
 <table>
 <thead>
@@ -1358,7 +1429,8 @@
 </tr>
 </tbody>
 </table>
-<p>Digi-Key prices checked on October 30, 2026.</p>
+<p>Digi-Key prices checked on October 30, 2026.
+ <em>Costs reflect the original Digi-Key order. Parts added during rework (photoresistor, protoboard, wire) came from lab stock.</em> </p>
 <h2 id="datasheets">Datasheets</h2>
 <ul>
 <li><a href="../Datasheet_SHT3x_ARP.pdf">SHT3x-ARP humidity sensor</a></li>
