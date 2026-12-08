@@ -572,6 +572,24 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
+  <a href="#final-major-components" class="md-nav__link">
+    <span class="md-ellipsis">
+      Final Major Components
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#final-design-changes" class="md-nav__link">
+    <span class="md-ellipsis">
+      Final Design Changes
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#design-constraints-used-to-judge-options" class="md-nav__link">
     <span class="md-ellipsis">
       Design Constraints Used to Judge Options
@@ -590,6 +608,15 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#final-build-the-sht31-arp-b-was-not-installed-on-the-final-board-it-could-not-be-soldered-reliably-with-a-soldering-iron-and-the-lab-had-no-paste-for-the-reflow-oven-to-keep-the-analog-signal-path-working-i-used-a-photoresistor-as-a-stand-in-sensor-it-connects-from-the-op-amp-input-tp4-to-ground-and-r2-10-k-to-5va-originally-the-sensors-reset-pull-up-acts-as-its-pull-up-bright-light-lowers-its-resistance-and-pulls-the-voltage-down-and-darkness-raises-it-the-signal-then-goes-through-the-same-op-amp-rc-filter-and-adc-input-as-the-original-design-the-firmware-turns-the-reading-into-a-daynight-decision-and-sends-todday-or-todnight-to-the-team-hub-the-sht31-remains-the-recommended-sensor-for-a-future-revision-mounted-on-a-breakout-board-or-soldered-with-hot-air-see-hardware-v20" class="md-nav__link">
+    <span class="md-ellipsis">
+      Final build: The SHT31-ARP-B was not installed on the final board. It could not be soldered reliably with a soldering iron, and the lab had no paste for the reflow oven. To keep the analog signal path working, I used a photoresistor as a stand in sensor. It connects from the op amp input (TP4) to ground, and R2 (10 kΩ to +5VA, originally the sensor's RESET pull up) acts as its pull up. Bright light lowers its resistance and pulls the voltage down, and darkness raises it. The signal then goes through the same op amp, RC filter and ADC input as the original design. The firmware turns the reading into a day/night decision and sends TOD,DAY or TOD,NIGHT to the team hub. The SHT31 remains the recommended sensor for a future revision, mounted on a breakout board or soldered with hot air (see Hardware V2.0).
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#2-signal-amplifier-op-amp-humidity-sensing-subsystem" class="md-nav__link">
     <span class="md-ellipsis">
       2. Signal Amplifier (Op Amp) — Humidity Sensing Subsystem
@@ -599,9 +626,27 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#final-build-the-mcp6001-on-the-pcb-was-damaged-when-a-bad-solder-joint-on-the-l7805s-ground-leg-let-the-5-v-rail-rise-to-about-85-v-which-is-above-the-mcp6001s-6-v-maximum-pad-2-of-the-footprint-also-lifted-while-i-was-removing-the-damaged-part-i-replaced-it-with-the-mcp6002-ip-backup-mounted-on-a-small-protoboard-and-wired-to-the-boards-test-points-and-remaining-u4-pads-using-the-same-r11r12-gain-resistors-on-the-pcb-the-unused-second-amplifier-is-tied-off-in-b-to-gnd-in-b-to-out-b-so-it-cant-oscillate" class="md-nav__link">
+    <span class="md-ellipsis">
+      Final build: The MCP6001 on the PCB was damaged when a bad solder joint on the L7805's ground leg let the 5 V rail rise to about 8.5 V, which is above the MCP6001's 6 V maximum. Pad 2 of the footprint also lifted while I was removing the damaged part. I replaced it with the MCP6002-I/P backup, mounted on a small protoboard and wired to the board's test points and remaining U4 pads, using the same R11/R12 gain resistors on the PCB. The unused second amplifier is tied off (+IN B to GND, −IN B to OUT B) so it can't oscillate.
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#3-low-pass-filter-humidity-sensing-subsystem" class="md-nav__link">
     <span class="md-ellipsis">
       3. Low-Pass Filter — Humidity Sensing Subsystem
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rationale-the-rc-filter-is-the-simplest-solution-that-removes-noise-well-above-the-sensors-bandwidth-in-the-final-firmware-each-reading-is-the-average-of-16-adc-samples-which-smooths-the-remaining-noise-and-still-updates-once-per-second" class="md-nav__link">
+    <span class="md-ellipsis">
+      Rationale: The RC filter is the simplest solution that removes noise well above the sensor's bandwidth. In the final firmware, each reading is the average of 16 ADC samples, which smooths the remaining noise and still updates once per second.
     </span>
   </a>
   
@@ -626,9 +671,9 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#pin-table-pic18f57q43-curiosity-nano" class="md-nav__link">
+  <a href="#pin-table-pic18f57q43-curiosity-nano-final-firmware" class="md-nav__link">
     <span class="md-ellipsis">
-      Pin Table — PIC18F57Q43 Curiosity Nano
+      Pin Table — PIC18F57Q43 Curiosity Nano (Final Firmware)
     </span>
   </a>
   
@@ -917,6 +962,24 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
+  <a href="#final-major-components" class="md-nav__link">
+    <span class="md-ellipsis">
+      Final Major Components
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#final-design-changes" class="md-nav__link">
+    <span class="md-ellipsis">
+      Final Design Changes
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#design-constraints-used-to-judge-options" class="md-nav__link">
     <span class="md-ellipsis">
       Design Constraints Used to Judge Options
@@ -935,6 +998,15 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#final-build-the-sht31-arp-b-was-not-installed-on-the-final-board-it-could-not-be-soldered-reliably-with-a-soldering-iron-and-the-lab-had-no-paste-for-the-reflow-oven-to-keep-the-analog-signal-path-working-i-used-a-photoresistor-as-a-stand-in-sensor-it-connects-from-the-op-amp-input-tp4-to-ground-and-r2-10-k-to-5va-originally-the-sensors-reset-pull-up-acts-as-its-pull-up-bright-light-lowers-its-resistance-and-pulls-the-voltage-down-and-darkness-raises-it-the-signal-then-goes-through-the-same-op-amp-rc-filter-and-adc-input-as-the-original-design-the-firmware-turns-the-reading-into-a-daynight-decision-and-sends-todday-or-todnight-to-the-team-hub-the-sht31-remains-the-recommended-sensor-for-a-future-revision-mounted-on-a-breakout-board-or-soldered-with-hot-air-see-hardware-v20" class="md-nav__link">
+    <span class="md-ellipsis">
+      Final build: The SHT31-ARP-B was not installed on the final board. It could not be soldered reliably with a soldering iron, and the lab had no paste for the reflow oven. To keep the analog signal path working, I used a photoresistor as a stand in sensor. It connects from the op amp input (TP4) to ground, and R2 (10 kΩ to +5VA, originally the sensor's RESET pull up) acts as its pull up. Bright light lowers its resistance and pulls the voltage down, and darkness raises it. The signal then goes through the same op amp, RC filter and ADC input as the original design. The firmware turns the reading into a day/night decision and sends TOD,DAY or TOD,NIGHT to the team hub. The SHT31 remains the recommended sensor for a future revision, mounted on a breakout board or soldered with hot air (see Hardware V2.0).
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#2-signal-amplifier-op-amp-humidity-sensing-subsystem" class="md-nav__link">
     <span class="md-ellipsis">
       2. Signal Amplifier (Op Amp) — Humidity Sensing Subsystem
@@ -944,9 +1016,27 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#final-build-the-mcp6001-on-the-pcb-was-damaged-when-a-bad-solder-joint-on-the-l7805s-ground-leg-let-the-5-v-rail-rise-to-about-85-v-which-is-above-the-mcp6001s-6-v-maximum-pad-2-of-the-footprint-also-lifted-while-i-was-removing-the-damaged-part-i-replaced-it-with-the-mcp6002-ip-backup-mounted-on-a-small-protoboard-and-wired-to-the-boards-test-points-and-remaining-u4-pads-using-the-same-r11r12-gain-resistors-on-the-pcb-the-unused-second-amplifier-is-tied-off-in-b-to-gnd-in-b-to-out-b-so-it-cant-oscillate" class="md-nav__link">
+    <span class="md-ellipsis">
+      Final build: The MCP6001 on the PCB was damaged when a bad solder joint on the L7805's ground leg let the 5 V rail rise to about 8.5 V, which is above the MCP6001's 6 V maximum. Pad 2 of the footprint also lifted while I was removing the damaged part. I replaced it with the MCP6002-I/P backup, mounted on a small protoboard and wired to the board's test points and remaining U4 pads, using the same R11/R12 gain resistors on the PCB. The unused second amplifier is tied off (+IN B to GND, −IN B to OUT B) so it can't oscillate.
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#3-low-pass-filter-humidity-sensing-subsystem" class="md-nav__link">
     <span class="md-ellipsis">
       3. Low-Pass Filter — Humidity Sensing Subsystem
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rationale-the-rc-filter-is-the-simplest-solution-that-removes-noise-well-above-the-sensors-bandwidth-in-the-final-firmware-each-reading-is-the-average-of-16-adc-samples-which-smooths-the-remaining-noise-and-still-updates-once-per-second" class="md-nav__link">
+    <span class="md-ellipsis">
+      Rationale: The RC filter is the simplest solution that removes noise well above the sensor's bandwidth. In the final firmware, each reading is the average of 16 ADC samples, which smooths the remaining noise and still updates once per second.
     </span>
   </a>
   
@@ -971,9 +1061,9 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#pin-table-pic18f57q43-curiosity-nano" class="md-nav__link">
+  <a href="#pin-table-pic18f57q43-curiosity-nano-final-firmware" class="md-nav__link">
     <span class="md-ellipsis">
-      Pin Table — PIC18F57Q43 Curiosity Nano
+      Pin Table — PIC18F57Q43 Curiosity Nano (Final Firmware)
     </span>
   </a>
   
@@ -1007,6 +1097,70 @@
 <strong>Sidra Elsaady: Humidity Sensing Subsystem (Sensor)</strong></p>
 <p>This page compares at least three candidate solutions for each major block in my subsystem's block diagram, then gives the part I selected and why. Every selection below belongs to the Humidity Sensing Subsystem unless noted otherwise.</p>
 <p>The Microchip PIC18F57Q43 Curiosity Nano was selected for us, so it does not get a selection table (it is still included in the power budget). Passives, connectors, pushbuttons, standard LEDs and fuses are excluded from the assignment.</p>
+<h2 id="final-major-components">Final Major Components</h2>
+<p>This table lists the major components used in the final, as built version of my subsystem. Passives, connectors, pushbuttons, LEDs and fuses are not included.</p>
+<table>
+<thead>
+<tr>
+<th>Block</th>
+<th>Final Part</th>
+<th>Manufacturer</th>
+<th>Part Number</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Microcontroller</td>
+<td>PIC18F57Q43 Curiosity Nano</td>
+<td>Microchip</td>
+<td>DM164150</td>
+<td>Provided by the course, socketed on the PCB</td>
+</tr>
+<tr>
+<td>Sensor (final build)</td>
+<td>Photoresistor (light dependent resistor)</td>
+<td>—</td>
+<td>—</td>
+<td>Stand in for the SHT31-ARP-B; measures light level for day/night</td>
+</tr>
+<tr>
+<td>Sensor (original design)</td>
+<td>Analog humidity/temperature sensor</td>
+<td>Sensirion</td>
+<td>SHT31-ARP-B</td>
+<td>Designed in, but not installed (see Final Design Changes)</td>
+</tr>
+<tr>
+<td>Op amp</td>
+<td>Dual rail-to-rail op amp, PDIP-8</td>
+<td>Microchip</td>
+<td>MCP6002-I/P</td>
+<td>Replaced the MCP6001T-I/OT, mounted on a protoboard</td>
+</tr>
+<tr>
+<td>5 V regulator</td>
+<td>5 V 1.5 A linear regulator, TO-220</td>
+<td>STMicroelectronics</td>
+<td>L7805CV</td>
+<td>Unchanged</td>
+</tr>
+<tr>
+<td>Power source</td>
+<td>9 V 1.2 A wall adapter</td>
+<td>CUI Devices</td>
+<td>SWI12-9-N-P5</td>
+<td>Unchanged</td>
+</tr>
+</tbody>
+</table>
+<h2 id="final-design-changes">Final Design Changes</h2>
+<p>The PCB was built from the schematic on the Schematic page, but three things changed during assembly and testing. Each one is explained in more detail in its section below.</p>
+<ul>
+<li><strong>Sensor:</strong> The SHT31-ARP-B needs solder paste and a reflow oven, and we did not have solder paste, so a photoresistor is used as a stand in sensor (see section 1).</li>
+<li><strong>Op amp:</strong> The MCP6001T stopped working after an overvoltage on the 5 V rail, so it was replaced with an MCP6002-I/P on a protoboard (see section 2).</li>
+<li><strong>Team UART:</strong> The UART to Zander's hub board was moved from the ribbon connector J2 (RC2/RC3) to the spare GPIO header J4 (pins 1 and 2, RC4/RC5). On the PIC18F57Q43, only UART1 can put both TX and RX on port C, so UART1 is used for the team link and UART5 sends debug output to the Nano's USB port (see the pin table).</li>
+</ul>
 <h2 id="design-constraints-used-to-judge-options">Design Constraints Used to Judge Options</h2>
 <table>
 <thead>
@@ -1065,6 +1219,7 @@
 </tbody>
 </table>
 <p><em>Prices are qty-1 prices from authorized distributors as of October 2026 and should be rechecked when ordering.</em></p>
+<hr>
 <hr>
 <h2 id="1-humidity-sensor-humidity-sensing-subsystem">1. Humidity Sensor — <strong>Humidity Sensing Subsystem</strong></h2>
 <ol>
@@ -1184,8 +1339,8 @@
 </li>
 </ol>
 <p><strong>Choice:</strong> Option 1: Sensirion SHT31-ARP-B</p>
-<p><strong>Rationale:</strong> The SHT31-ARP-B is the only option that meets the ±3 %RH accuracy requirement out of the box, because it is factory calibrated at ±2 %RH. Its ratiometric output scales with the same 5 V rail that the PIC ADC uses as a reference, so small regulator variations don't show up as humidity errors. The analog output also fits the course requirement to condition a real-world signal before digitizing it. The HIH-4000 is easier to solder, but it misses the accuracy spec and costs about 48 times as much on Digi-Key with very limited availability. The HS1101LF would need a calibration process we can't verify against PR 2.1. The main risk with the SHT31 is its small DFN package (0.5 mm pitch with a center pad). Because our boards are fabricated by JLCPCB, this pitch is well within their standard capabilities, and the solder mask reduces the chance of solder bridges. </p>
-<hr>
+<p><strong>Rationale:</strong> The SHT31-ARP-B is the only option that meets the ±3 %RH accuracy requirement out of the box, because it is factory calibrated at ±2 %RH. Its ratiometric output scales with the same 5 V rail that the PIC ADC uses as a reference, so small regulator variations don't show up as humidity errors. The analog output also fits the course requirement to condition a real-world signal before digitizing it. The HIH-4000 is easier to solder, but it misses the accuracy spec and costs about 48 times as much on Digi-Key with very limited availability. The HS1101LF would need a calibration process we can't verify against PR 2.1. The main risk with the SHT31 is its small DFN package (0.5 mm pitch with a center pad). JLCPCB can fabricate pads at this pitch without trouble, but the part still has to be soldered by hand, which turned out to be the real problem (see below). </p>
+<h2 id="final-build-the-sht31-arp-b-was-not-installed-on-the-final-board-it-could-not-be-soldered-reliably-with-a-soldering-iron-and-the-lab-had-no-paste-for-the-reflow-oven-to-keep-the-analog-signal-path-working-i-used-a-photoresistor-as-a-stand-in-sensor-it-connects-from-the-op-amp-input-tp4-to-ground-and-r2-10-k-to-5va-originally-the-sensors-reset-pull-up-acts-as-its-pull-up-bright-light-lowers-its-resistance-and-pulls-the-voltage-down-and-darkness-raises-it-the-signal-then-goes-through-the-same-op-amp-rc-filter-and-adc-input-as-the-original-design-the-firmware-turns-the-reading-into-a-daynight-decision-and-sends-todday-or-todnight-to-the-team-hub-the-sht31-remains-the-recommended-sensor-for-a-future-revision-mounted-on-a-breakout-board-or-soldered-with-hot-air-see-hardware-v20"><strong>Final build:</strong> The SHT31-ARP-B was not installed on the final board. It could not be soldered reliably with a soldering iron, and the lab had no paste for the reflow oven. To keep the analog signal path working, I used a photoresistor as a stand in sensor. It connects from the op amp input (TP4) to ground, and R2 (10 kΩ to +5VA, originally the sensor's RESET pull up) acts as its pull up. Bright light lowers its resistance and pulls the voltage down, and darkness raises it. The signal then goes through the same op amp, RC filter and ADC input as the original design. The firmware turns the reading into a day/night decision and sends <code>TOD,DAY</code> or <code>TOD,NIGHT</code> to the team hub. The SHT31 remains the recommended sensor for a future revision, mounted on a breakout board or soldered with hot air (see Hardware V2.0).</h2>
 <h2 id="2-signal-amplifier-op-amp-humidity-sensing-subsystem">2. Signal Amplifier (Op Amp) — <strong>Humidity Sensing Subsystem</strong></h2>
 <ol>
 <li>
@@ -1288,8 +1443,8 @@
 </li>
 </ol>
 <p><strong>Choice:</strong> Option 1: Microchip MCP6001T-I/OT</p>
-<p><strong>Rationale:</strong> The amplifier has to pass the sensor's full 0.5–4.5 V output on a single 5 V supply without loading the sensor, which can only drive ±100 µA and 5 nF. The MCP6001's rail-to-rail input and output handles this, and its 170 µA max draw barely affects the power budget. I set it up as a non inverting amplifier with a gain of 1.1 (1 + R11/R12 = 1 + 1 kΩ/10 kΩ), which stretches the signal to 0.55-4.95 V so it uses more of the ADC's 0-5 V range without clipping at the rails. The LM358 was rejected because its output tops out around 3.5 V, which would cut off the top quarter of the humidity range. The MCP6002 works the same way and is easier to solder, so it stays as a backup if I ever need a second-order active filter, but for a single gain stage the smaller MCP6001 saves board space near the sensor.</p>
-<hr>
+<p><strong>Rationale:</strong> The amplifier has to pass the sensor's full 0.5-4.5 V output on a single 5 V supply without loading the sensor, which can only drive ±100 µA and 5 nF. The MCP6001's rail to rail input and output handles this, and its 170 µA max draw barely affects the power budget. I set it up as a non inverting amplifier with R11 = 330 Ω and R12 = 10 kΩ, which gives a gain of 1.03. That keeps the output just inside the rails, so it uses nearly the whole 0-5 V ADC range without clipping. The LM358 was rejected because its output tops out around 3.5 V, which would cut off the top quarter of the humidity range. The MCP6002 works the same way and is easier to solder, so I ordered it as the breadboard version and as a backup.</p>
+<h2 id="final-build-the-mcp6001-on-the-pcb-was-damaged-when-a-bad-solder-joint-on-the-l7805s-ground-leg-let-the-5-v-rail-rise-to-about-85-v-which-is-above-the-mcp6001s-6-v-maximum-pad-2-of-the-footprint-also-lifted-while-i-was-removing-the-damaged-part-i-replaced-it-with-the-mcp6002-ip-backup-mounted-on-a-small-protoboard-and-wired-to-the-boards-test-points-and-remaining-u4-pads-using-the-same-r11r12-gain-resistors-on-the-pcb-the-unused-second-amplifier-is-tied-off-in-b-to-gnd-in-b-to-out-b-so-it-cant-oscillate"><strong>Final build:</strong> The MCP6001 on the PCB was damaged when a bad solder joint on the L7805's ground leg let the 5 V rail rise to about 8.5 V, which is above the MCP6001's 6 V maximum. Pad 2 of the footprint also lifted while I was removing the damaged part. I replaced it with the MCP6002-I/P backup, mounted on a small protoboard and wired to the board's test points and remaining U4 pads, using the same R11/R12 gain resistors on the PCB. The unused second amplifier is tied off (+IN B to GND, −IN B to OUT B) so it can't oscillate.</h2>
 <h2 id="3-low-pass-filter-humidity-sensing-subsystem">3. Low-Pass Filter — <strong>Humidity Sensing Subsystem</strong></h2>
 <p>The filter block is built from passives, which the assignment excludes. It is included here briefly because it is a block on my diagram.</p>
 <ol>
@@ -1367,9 +1522,8 @@
 </table>
 </li>
 </ol>
-<p><strong>Choice:</strong> Option 1 in hardware, plus Option 3 ADCC averaging in firmware.</p>
-<p><strong>Rationale:</strong> The RC filter is the simplest solution that removes noise well above the sensor's bandwidth, while the ADCC averaging smooths the remaining noise at no cost and still updates far faster than the 2 s requirement.</p>
-<hr>
+<p><strong>Choice:</strong> Option 1 in hardware, plus Option 3 averaging in firmware.</p>
+<h2 id="rationale-the-rc-filter-is-the-simplest-solution-that-removes-noise-well-above-the-sensors-bandwidth-in-the-final-firmware-each-reading-is-the-average-of-16-adc-samples-which-smooths-the-remaining-noise-and-still-updates-once-per-second"><strong>Rationale:</strong> The RC filter is the simplest solution that removes noise well above the sensor's bandwidth. In the final firmware, each reading is the average of 16 ADC samples, which smooths the remaining noise and still updates once per second.</h2>
 <h2 id="4-5-v-voltage-regulator-humidity-sensing-subsystem-power">4. 5 V Voltage Regulator — <strong>Humidity Sensing Subsystem power</strong></h2>
 <ol>
 <li>
@@ -1488,7 +1642,7 @@
 </thead>
 <tbody>
 <tr>
-<td>Regulated 9 V output with plenty of current margin (1.2 A vs 39.9 mA needed)</td>
+<td>Regulated 9 V output with plenty of current margin (1.2 A vs 59.7 mA needed)</td>
 <td>Requires an outlet near the device</td>
 </tr>
 <tr>
@@ -1566,11 +1720,13 @@
 <p><strong>Choice:</strong> Option 1: CUI Devices SWI12-9-N-P5 9 V 1.2 A wall adapter</p>
 <p><strong>Rationale:</strong> The course requires a 9 V supply through a barrel jack, and a regulated wall adapter keeps the L7805 input steady for accurate ratiometric readings. The 1.2 A rating leaves a large margin over my 59.7 mA draw and stays below the team's 1.5 A input limit (PR 6.1). A battery pack would drop below the L7805's dropout limit partway through discharge, which would cause the 5 V rail and the humidity reading to drift.</p>
 <hr>
-<h2 id="pin-table-pic18f57q43-curiosity-nano">Pin Table — PIC18F57Q43 Curiosity Nano</h2>
+<h2 id="pin-table-pic18f57q43-curiosity-nano-final-firmware">Pin Table — PIC18F57Q43 Curiosity Nano (Final Firmware)</h2>
+<p>The firmware configures every pin directly in <code>main.c</code>. UART TX/RX are assigned with Peripheral Pin Select (PPS).</p>
 <table>
 <thead>
 <tr>
 <th>PIC Pin</th>
+<th>Nano Pin</th>
 <th>Function</th>
 <th>Connected To</th>
 <th>Direction</th>
@@ -1580,84 +1736,118 @@
 <tbody>
 <tr>
 <td>RA0</td>
-<td>ANA0 (ADCC input)</td>
-<td>Op amp (non-inverting, G = 1.1) → RC filter output</td>
+<td>43</td>
+<td>ANA0 (12-bit ADCC input)</td>
+<td>Photoresistor - op amp (G = 1.03) - R3/C6 filter (TP6, HUM_ADC)</td>
 <td>Input</td>
-<td>Analog, 0.55–4.95 V</td>
-</tr>
-<tr>
-<td>RA1</td>
-<td>ANA1 (ADCC input)</td>
-<td>SHT31-ARP-B T (temperature) output</td>
-<td>Input</td>
-<td>Analog, 0.5–4.5 V</td>
-</tr>
-<tr>
-<td>RC2</td>
-<td>U1TX (UART1 transmit)</td>
-<td>R4/R5 divider → Connector 1, pin 2 → hub board</td>
-<td>Output</td>
-<td>Digital serial, 0–3.3 V on ribbon</td>
-</tr>
-<tr>
-<td>RC3</td>
-<td>U1RX (UART1 receive), TTL input level</td>
-<td>Connector 1, pin 1 → R6 1 kΩ ← hub board</td>
-<td>Input</td>
-<td>Digital serial, 0–3.3 V</td>
-</tr>
-<tr>
-<td>RD0</td>
-<td>Digital output</td>
-<td>Heartbeat LED (yellow) via 330 Ω</td>
-<td>Output</td>
-<td>Digital, 0–5 V</td>
-</tr>
-<tr>
-<td>RD1</td>
-<td>Digital output</td>
-<td>Debug LED (red) via 330 Ω</td>
-<td>Output</td>
-<td>Digital, 0–5 V</td>
+<td>Analog, 0–5 V</td>
 </tr>
 <tr>
 <td>RB0</td>
+<td>46</td>
 <td>Digital input</td>
-<td>Pushbutton SW1 (10 kΩ pull-up, RC debounce)</td>
+<td>Pushbutton SW1 (R9 10 kΩ pull up, R10/C7 debounce)</td>
 <td>Input</td>
-<td>Digital, 0–5 V</td>
+<td>Digital, active low. Prints "button pressed" and resets the day/night calibration</td>
 </tr>
 <tr>
-<td>RC4–RC7, RE0, RE1, RF4, RF5</td>
-<td>Spare GPIO</td>
-<td>J4 1×8 header</td>
+<td>RC4</td>
+<td>11</td>
+<td>U1TX (UART1 transmit)</td>
+<td>J4 pin 1 to Zander's hub RX</td>
+<td>Output</td>
+<td>5 V UART, 9600 baud, sends 'TOD,DAY' / `TOD,NIGHT' once per second</td>
+</tr>
+<tr>
+<td>RC5</td>
+<td>12</td>
+<td>U1RX (UART1 receive)</td>
+<td>J4 pin 2 ← Zander's hub TX</td>
+<td>Input</td>
+<td>5 V UART, 9600 baud</td>
+</tr>
+<tr>
+<td>RF0</td>
 <td>—</td>
-<td>Digital, 0–5 V</td>
+<td>U5TX (UART5 transmit)</td>
+<td>Nano on board debugger (USB virtual COM port)</td>
+<td>Output</td>
+<td>Debug output, 9600 baud</td>
+</tr>
+<tr>
+<td>RF1</td>
+<td>—</td>
+<td>U5RX (UART5 receive)</td>
+<td>Nano on board debugger (USB virtual COM port)</td>
+<td>Input</td>
+<td>Debug, 9600 baud</td>
+</tr>
+<tr>
+<td>RF3</td>
+<td>—</td>
+<td>Digital output</td>
+<td>Nano on board LED0</td>
+<td>Output</td>
+<td>Heartbeat, toggles once per second</td>
+</tr>
+<tr>
+<td>RA1</td>
+<td>44</td>
+<td>Not used in final firmware</td>
+<td>SHT31 T (temperature) output, sensor not installed</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>RC2 / RC3</td>
+<td>7 / 8</td>
+<td>Not used in final firmware</td>
+<td>Original ribbon UART path (R4 to JP2 to J2 pin 2, J2 pin 1 → JP3 → R6)</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>RD0 / RD1</td>
+<td>20 / 21</td>
+<td>Not used in final firmware</td>
+<td>Heartbeat and debug LEDs (D2/D3)</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>RC6, RC7, RE0, RE1, RF4, RF5</td>
+<td>13, 19, 31, 32, 34, 35</td>
+<td>Spare GPIO</td>
+<td>J4 pins 3–8</td>
+<td>—</td>
+<td>—</td>
 </tr>
 <tr>
 <td>GND</td>
+<td>52</td>
 <td>Ground</td>
-<td>Connector 1, pin 8</td>
+<td>Board ground (J4 has no GND pin, so ground is shared through J2 pin 8 or TP2)</td>
 <td>—</td>
-<td>Ground</td>
+<td>—</td>
 </tr>
 <tr>
 <td>VTG</td>
-<td>5 V supply</td>
-<td>L7805CV output (via JP9)</td>
+<td>51</td>
+<td>5 V supply input</td>
+<td>L7805CV output via JP9</td>
 <td>Power in</td>
 <td>5 V</td>
 </tr>
 <tr>
 <td>VOFF</td>
+<td>55</td>
 <td>Disable on-board regulator</td>
-<td>GND</td>
+<td>Tied to GND</td>
 <td>—</td>
-<td>Tied to GND when VTG is powered externally</td>
+<td>Required when VTG is powered externally</td>
 </tr>
 </tbody>
 </table>
-<p>Connector 1 pins 3–7 are not connected. Unused PIC pins are set as outputs driven low in firmware.</p>
 <hr>
 
 
