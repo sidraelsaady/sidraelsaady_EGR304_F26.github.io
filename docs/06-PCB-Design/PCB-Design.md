@@ -22,8 +22,8 @@ title: PCB Design
 | File | Contents |
 | --- | --- |
 | [PCB layout PDF](SidraElsaady202_PCB_Layout.pdf) | Front and back views in one document |
-| [Editable KiCad project ZIP](SidraElsaady2.zip) | Schematic, PCB, project settings, and custom libraries. Extract and open `Revision-L.kicad_pro` in KiCad 10. |
-| [Gerber and drill ZIP](gerberfinalfile.zip) | Fabrication files for both copper layers, solder mask, silkscreen, and board outline, with separate plated and unplated drill files |
+| [Editable KiCad project ZIP](finalkicaddec.zip) | Schematic, PCB, project settings, and custom libraries. Extract and open `Revision-L.kicad_pro` in KiCad 10. |
+| [Gerber and drill ZIP](gerberfilestest2.zip) | Fabrication files for both copper layers, solder mask, silkscreen, and board outline, with separate plated and unplated drill files |
 | [KiCad DRC confirmation](finaldrccheck.pdf) | The full PCB and Design Rules Checker results in one screenshot |
 
 ## Verification
