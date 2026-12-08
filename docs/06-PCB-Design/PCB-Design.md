@@ -17,12 +17,11 @@ title: PCB Design
 
 ![Back layout showing bottom copper, silkscreen, and the board outline as viewed from the back](sidrapcbback.png)
 
-## Raw PCB 
-(ADD PHOTO)
 
 #### Finished PCB (After Soldering and Testing)
 
 ![Finished PCB soldered](pcbsoldered.png)
+![Group PCB](workinglcdpcb.png)
 
 ## As Built Changes
 
