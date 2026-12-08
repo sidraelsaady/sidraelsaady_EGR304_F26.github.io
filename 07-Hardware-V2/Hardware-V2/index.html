@@ -1051,8 +1051,7 @@
 
 
 <h1 id="hardware-v20">Hardware V2.0</h1>
-<p>This page describes what I would change if I built a second version of my humidity sensing board. Every item comes from a problem I ran into while assembling, testing and connecting the Version 1 board to my team. The schematic below is the Version 1 design, and each section refers to the part of it that would change.</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../04-Schematic/SCHEMATIC_IMAGE.png" data-desc-position="bottom"><img alt="Version 1 schematic" src="../04-Schematic/SCHEMATIC_IMAGE.png"></a></p>
+<p>This page describes what I would change if I built a second version of my humidity sensing board. Every item comes from a problem I ran into while assembling, testing and connecting the Version 1 board to my team. </p>
 <h2 id="1-sensor">1. Sensor</h2>
 <p><strong>Problem:</strong> My sensor comes in a 2.5 × 2.5 mm DFN-8 package with no leads and a ground pad underneath. It has to be reflowed with solder paste, and we did not have solder paste for the reflow oven, so the sensor was never installed. I had to use a photoresistor from TP4 to GND, with R2 as its pull up, as a stand in so the rest of the analog path could still be tested.</p>
 <p><strong>V2.0 change:</strong> Replace the bare DFN footprint with a header for a pre assembled SHT31 breakout board or keep the footprint and add a through hole header beside it so either option can be used. A breakout can be soldered with a regular iron and replaced without rework. </p>
