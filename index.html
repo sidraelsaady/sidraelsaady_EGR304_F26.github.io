@@ -963,34 +963,41 @@
 <h1 id="environmental-monitoring-device">Environmental Monitoring Device</h1>
 <p>for</p>
 <h3 id="team-202">Team 202</h3>
-<p><b>Submission: </b></p>
+<p><b>Submission: </b>Final Report</p>
 </div>
 <h2 id="introduction">Introduction</h2>
 <p>This datasheet documents the <strong>Humidity Sensing Subsystem</strong> I designed for Team 202's
-Environmental Monitoring Device in EGR 304. It walks through the design from block diagram
-to component selection, schematic, and power budget, so a reader can understand what the
-board does, why each part was chosen, and how it connects to the rest of the team's system.</p>
+Environmental Monitoring Device in EGR 304. It follows the design from block diagram to
+component selection, schematic, power budget, and PCB, and then covers how the board was
+actually built, tested, and what I would change in a second version.</p>
 <h2 id="project-summary">Project Summary</h2>
-<p>Team 202 is building an <strong>Environmental Monitoring Device</strong>: a set of four connected boards
-that each measure part of the surrounding environment and report it to a central hub board
-with an LCD display. Each teammate designs their own board, and the boards share data over
-an 8-wire ribbon cable using the class connector standard.</p>
-<p>My board measures <strong>relative humidity</strong>. A Sensirion SHT31-ARP-B analog sensor produces a
-voltage proportional to humidity, an MCP6001 op amp amplifies it, an RC low-pass filter
-removes noise, and the PIC18F57Q43 Curiosity Nano converts it to a number. The PIC then sends
-the humidity reading to Zander Boward's hub board over UART, where it is displayed.</p>
+<p>Team 202 is building an <strong>Environmental Monitoring Device</strong> a set of connected boards that
+each measure part of the surrounding environment and report it to a central hub board with an
+LCD display. Each teammate designs their own board, and the boards share data over UART.</p>
+<p>My board was designed to measure <strong>relative humidity</strong>. In the original design, a Sensirion
+SHT31-ARP-B analog sensor produces a voltage proportional to humidity, an MCP6001 op amp
+buffers it, an RC low-pass filter removes noise, and the PIC18F57Q43 Curiosity Nano converts
+it to a number with its 12-bit ADC.</p>
+<p>During assembly, the SHT31's tiny DFN package couldn't be hand soldered reliably, so the
+final build uses a <strong>photoresistor</strong> as a stand in sensor on the same analog signal path. The
+original op amp was damaged during soldering and was replaced with an <strong>MCP6002</strong>. The PIC reads
+the light level, decides whether it is day or night, and sends <strong>'TOD,DAY'</strong> or
+<strong>'TOD,NIGHT'</strong>  to Zander hub board over UART once per second, where it is displayed.
+The details of these changes are on the PCB Design and Hardware V2.0 pages. </p>
 <p>See the full system in our <a href="https://asu-egr304-2026-f-202.github.io/ASU-EGR304-2026-F-202/">team report</a>.</p>
 <h2 id="my-contribution">My Contribution</h2>
 <p>I am responsible for the humidity sensing subsystem, from sensor selection through the
-schematic and PCB. Use the sections below to navigate:</p>
+schematic, PCB, assembly, and firmware. Use the sections below to navigate:</p>
 <ul>
 <li><a href="01-Block-Diagram/Block-Diagram/">Block Diagram</a>: how power and signals flow through my board</li>
 <li><a href="02-Component-Selection/Component-Selection/">Component Selection</a>: the options I compared and why I chose each part</li>
 <li><a href="03-BOM/BOM/">Bill of Materials</a>: parts list for the board</li>
 <li><a href="04-Schematic/schematic/">Schematic</a>: the full KiCad schematic with PDF and project files</li>
 <li><a href="05-Power-Budget/Power-Budget/">Power Budget</a>: current draw and regulator/fuse sizing</li>
+<li><a href="06-PCB-Design/PCB-Design/">PCB Design</a>: board layout, fabrication files, photos, and verification</li>
+<li><a href="07-Hardware-V2/Hardware-V2/">Hardware V2.0</a>: what I would improve in a second revision</li>
+<li><a href="08-Resources/Resources/">Resources</a>: final MPLAB X code project and downloads</li>
 </ul>
-<p>To review the details listed of the material used to construct the subsection, you can review it in the <a href="https://embedded-systems-design.github.io/EGR304DataSheetTemplate/03-BOM/BOM/">"BOM"</a> section of the datasheet.</p>
 
 
 
