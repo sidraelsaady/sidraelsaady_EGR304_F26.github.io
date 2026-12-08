@@ -26,6 +26,9 @@ Old block Diagram
 
 ## New block Diagram
 
+![Individual new block diagram](SidraElsaadyfinaldec.drawio.png) 
+
+
 
 ## How Each Block Meets the Team Product Requirements
 
