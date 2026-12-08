@@ -4,7 +4,8 @@ title: Hardware V2.0
 
 # Hardware V2.0
 
-This page describes what I would change if I built a second version of my humidity sensing board. Every item comes from a problem I ran into while assembling, testing and connecting the Version 1 board to my team. 
+This page describes what I would change if I built a second version of my humidity sensing board. Every item comes from a problem I ran into while assembling, testing and connecting the Version 1 board to my team. Below is the old schematic image that is describing the issues.
+![Version 1 schematic](oldschematic.png)
 
 
 ## 1. Sensor
