@@ -57,7 +57,18 @@ All parts are ordered from Digi-Key on one purchase request.
 | TP1,TP3-10 | Test point, miniature, red, through-hole (Keystone 5000) | Keystone Electronics | [5000](https://www.digikey.com/en/products/detail/keystone-electronics/5000/255326?s=N4IgTCBcDaINIFMCeBnALgewHYIAQFYAGYkAXQF8g) | 9 | 12 | $0.26 | $3.16 | Digi-Key |
 | U1 | PIC18F57Q43 Curiosity Nano development board | Microchip | EV50E86A | 1 | 0 | - | - | Class kit |
 | Off-board (J1) | AC/DC wall adapter, 9 V 1.2 A, 5.5 x 2.1 mm plug | CUI Devices | SWI12-9-N-P5 | 1 | 0 | - | - | Already owned |
+| Stand-in sensor | Photoresistor (light-dependent resistor), replaces U3 in final build | — | — | 1 | 1 | — | — | Lab stock |
+| Rework | Protoboard for MCP6002 op amp | — | — | 1 | 1 | — | — | Lab stock |
+| Rework | Hookup wire for protoboard and R2-to-TP4 jumper | — | — | — | — | — | — | Lab stock |
 
+### Final build changes
+
+The board was built from the original BOM with these changes:
+
+- **U3 (SHT31-ARP-B) not installed.** It needed solder paste and a reflow oven, and we did not have solder paste. A photoresistor connected from TP4 to GND, with R2 as its pull up, is used as a stand in sensor.
+- **U4 replaced.** The MCP6001T-I/OT stopped working after an overvoltage on the 5 V rail, and pad 2 lifted during removal. The MCP6002-I/P (originally ordered for breadboard testing) is mounted on a protoboard and wired to the board.
+- **R5 not installed (DNS).** The team UART runs at 5 V, so the 3.3 V divider is not needed.
+- 
 ## Cost summary
 
 | | Cost |
@@ -66,6 +77,7 @@ All parts are ordered from Digi-Key on one purchase request.
 | Full Digi-Key order with spares and breadboard parts | $52.51 |
 
  Digi-Key prices checked on October 30, 2026.
+ *Costs reflect the original Digi-Key order. Parts added during rework (photoresistor, protoboard, wire) came from lab stock.* 
 
 ## Datasheets
 
